@@ -131,6 +131,15 @@ External requirements:
 - The model coefficients are an **approximation** of variable importance, because PCA was applied before training.
 - A cancellation prediction is a probability, not a certainty.
 
+## Authors
+
+This project was developed as a team (Orange Team) within the Business Data Analytics degree at Mondragon Unibertsitatea, 2025-2026:
+
+- Iker Torrecilla
+- Maitane Ostolaza
+- Peio Garate
+- Eneko Anguiano
+
 ---
 ---
 
@@ -266,3 +275,12 @@ Requisitos externos:
 - Los clusters tienen silueta baja (≈0,15): describen tendencias, no grupos bien separados.
 - Los coeficientes del modelo son una **aproximación** de la importancia de las variables, porque se aplicó PCA antes de entrenar.
 - Una predicción de cancelación es una probabilidad, no una certeza.
+
+## Autores
+
+Este proyecto se desarrolló en equipo (Equipo Naranja) dentro del Grado en Business Data Analytics de Mondragon Unibertsitatea, curso 2025-2026:
+
+- Iker Torrecilla
+- Maitane Ostolaza
+- Peio Garate
+- Eneko Anguiano
