@@ -139,6 +139,8 @@ This project was developed as a team (Orange Team) within the Business Data Anal
 - Maitane Ostolaza
 - Peio Garate
 - Eneko Anguiano
+- Iñigo Barrenetxea
+- Ander Okina
 
 ---
 ---
@@ -284,3 +286,5 @@ Este proyecto se desarrolló en equipo (Equipo Naranja) dentro del Grado en Busi
 - Maitane Ostolaza
 - Peio Garate
 - Eneko Anguiano
+- Iñigo Barrenetxea
+- Ander Okina
