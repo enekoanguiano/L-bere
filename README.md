@@ -1,4 +1,4 @@
-# RETO 06 – Orange Team (Equipo Naranja)
+# Líbere
 
 🇬🇧 English · [🇪🇸 Español](#reto-06--equipo-naranja-español)
 
@@ -134,7 +134,7 @@ External requirements:
 ---
 ---
 
-# RETO 06 – Equipo Naranja (Español)
+# Líbere
 
 [🇬🇧 English](#reto-06--orange-team-equipo-naranja) · 🇪🇸 Español
 
