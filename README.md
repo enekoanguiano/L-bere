@@ -134,7 +134,7 @@ External requirements:
 ---
 ---
 
-# Líbere
+# Versión en español
 
 [🇬🇧 English](#reto-06--orange-team-equipo-naranja) · 🇪🇸 Español
 
